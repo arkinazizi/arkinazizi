@@ -1,11 +1,11 @@
- ![Arkin Azizi — Banner](https://media.licdn.com/dms/image/v2/D4D16AQGFolUsUCBGbA/profile-displaybackgroundimage-shrink_350_1400/B4DZwKMRneKgAY-/0/1769697516800?e=1775088000&v=beta&t=WLiw_n4PfyeCzA8BX194WG7jqrFLiXHzHGg0yjAPg60)
+ ![Erkin Azizi — Banner](https://media.licdn.com/dms/image/v2/D4D16AQGFolUsUCBGbA/profile-displaybackgroundimage-shrink_350_1400/B4DZwKMRneKgAY-/0/1769697516800?e=1775088000&v=beta&t=WLiw_n4PfyeCzA8BX194WG7jqrFLiXHzHGg0yjAPg60)
 
-# Arkin Azizi
+# Erkin Azizi
 
 iOS Developer
 
 ## About
-I’m Arkin Azizi — an iOS developer focused on building reliable, polished apps with a strong user experience.
+I’m Erkin Azizi — an iOS developer focused on building reliable, polished apps with a strong user experience.
 
 ## Tech
 - **Platforms**: iOS
